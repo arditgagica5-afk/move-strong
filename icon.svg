@@ -1,19 +1,18 @@
-{
-  "name": "Move Strong",
-  "short_name": "Move Strong",
-  "description": "Build strength throughout a comfortable range of motion.",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#000000",
-  "theme_color": "#0f1115",
-  "icons": [
-    {
-      "src": "./icon.svg",
-      "sizes": "192x192 512x512",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    }
-  ]
-}
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#000000"/>
+
+  <!-- M-Slash Mark -->
+  <path d="M161 267 L202 194 L233 233 L350 185 L232 255 L204 227 L184 258 Z" fill="#f5f5f5"/>
+  <path d="M225 267 L320 211 L334 267 L297 267 L291 240 L248 267 Z" fill="#f5f5f5"/>
+
+  <!-- MOVE STRONG -->
+  <g transform="translate(256, 314) skewX(-14) scale(1.16, 0.88)">
+    <text x="0" y="0"
+          text-anchor="middle"
+          font-family="Roboto, 'Noto Sans', Arial, sans-serif"
+          font-weight="700"
+          font-size="23"
+          letter-spacing="7.5"
+          fill="#f5f5f5">MOVE STRONG</text>
+  </g>
+</svg>
